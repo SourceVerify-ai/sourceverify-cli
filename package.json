@@ -1,0 +1,37 @@
+{
+  "name": "sourceverify",
+  "version": "0.1.0",
+  "description": "Verify scholarly references from the command line using the SourceVerify API",
+  "type": "module",
+  "bin": {
+    "sourceverify": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "sourceverify",
+    "citation",
+    "verification",
+    "references",
+    "scholarly",
+    "academic"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SourceVerify-ai/sourceverify-cli.git"
+  },
+  "homepage": "https://sourceverify.ai/developers/docs/cli",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.7.3"
+  }
+}
